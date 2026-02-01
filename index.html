@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Phila Hanong | Software, Data & Business Solutions</title>
+  <meta name="description" content="Portfolio of Phila Hanong — software development, databases, and data analytics projects." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar" role="banner">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">PH</span>
+        <div class="brand__text">
+          <span class="brand__name">Phila Hanong</span>
+          <span class="brand__tag">Software • Data • Business Solutions</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle icon-btn" id="navToggle" aria-controls="navMenu" aria-expanded="false" type="button">
+          <span class="sr-only">Open menu</span>
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="nav__menu" id="navMenu">
+          <a class="nav__link" href="#about">About</a>
+          <a class="nav__link" href="#skills">Skills</a>
+          <a class="nav__link" href="#constellation">Constellation</a>
+          <a class="nav__link" href="#projects">Projects</a>
+          <a class="nav__link" href="#achievements">Achievements</a>
+          <a class="nav__link" href="#contact">Contact</a>
+          <button class="btn btn--ghost" id="themeToggle" type="button" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+            <span class="btn__text">Theme</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="pill">
+            <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+            <span>Information Technology Graduate</span>
+          </div>
+
+          <h1 class="hero__title">
+            Data‑driven software, built with <span class="accent">clarity</span> and <span class="accent">purpose</span>.
+          </h1>
+
+          <p class="hero__subtitle" id="profileText"></p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#projects">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              View Projects
+            </a>
+
+            <a class="btn btn--ghost" href="#contact">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              Contact
+            </a>
+
+            <a class="btn btn--soft" href="Phila-Hanong-Resume.pdf" download>
+              <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero__stats" aria-label="Highlights">
+            <div class="stat">
+              <div class="stat__num" data-count="6">0</div>
+              <div class="stat__label">Key projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num" data-count="12">0</div>
+              <div class="stat__label">Core skills</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num" data-count="4">0</div>
+              <div class="stat__label">Certifications</div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="hero__visual" aria-label="Hero portrait">
+          <div class="card hero-visual card--gradient">
+            <div class="hero-visual__sparkles" aria-hidden="true">
+              <span class="sparkle s1"></span><span class="sparkle s2"></span><span class="sparkle snd s3"></span>
+              <span class="sparkle s4"></span><span class="sparkle s5"></span>
+            </div>
+            <div class="hero-visual__photo">
+              <img src="assets/profile/phila.jpg" alt="Portrait of Phila Hanong" />
+            </div>
+            <div class="hero-visual__overlay" aria-hidden="true"></div>
+            <div class="hero-visual__footer">
+              <div class="hero-visual__name">Phila Hanong</div>
+              <div class="hero-visual__role">Data Analytics & Software Developer</div>
+              <div class="hero-visual__actions">
+                <a class="icon-btn" id="heroGithub" href="#" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a class="icon-btn" id="heroLinkedin" href="#" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <button class="icon-btn" id="heroCopyEmail" type="button" aria-label="Copy email"><i class="fa-regular fa-copy"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">About</h2>
+          <p class="section__subtitle">A quick snapshot of what I do and how I work.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <h3 class="card__title"><i class="fa-solid fa-heart" aria-hidden="true"></i>Profile</h3>
+            <p class="card__text" id="aboutText"></p>
+            <div class="card__tags" id="interestTags"></div>
+          </article>
+
+          <article class="card card--gradient">
+            <h3 class="card__title"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>Education</h3>
+            <div class="mini" id="educationList"></div>
+
+            <div class="profile-card__divider"></div>
+
+            <h3 class="card__title"><i class="fa-solid fa-toolbox" aria-hidden="true"></i>How I add value</h3>
+            <ul class="list">
+              <li><span class="dot"></span>Build dashboards that turn metrics into decisions</li>
+              <li><span class="dot"></span>Design secure, normalized databases and scripts</li>
+              <li><span class="dot"></span>Develop web apps and APIs that are clean and scalable</li>
+              <li><span class="dot"></span>Communicate clearly, learn fast, work well in teams</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <h2 class="section__title">Skills</h2>
+            <p class="section__subtitle">Search and filter to quickly find what matters.</p>
+          </div>
+
+          <div class="controls" role="search">
+            <div class="search">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input id="globalSearch" type="search" placeholder="Search skills & projects…" autocomplete="off" />
+              <button class="icon-btn" id="clearSearch" type="button" aria-label="Clear search">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filters" id="skillFilters" aria-label="Skill filters"></div>
+        <div class="grid grid--3" id="skillGrid" aria-live="polite"></div>
+
+        <div class="hint">
+          <i class="fa-regular fa-lightbulb" aria-hidden="true"></i>
+          Tip: try filters like <strong>Data Analytics</strong> or search “Power BI”.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="constellation">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <h2 class="section__title">Capability Constellation</h2>
+            <p class="section__subtitle">An interactive map showing how my skills connect — hover to explore, click to filter projects.</p>
+          </div>
+          <div class="controls">
+            <button class="btn btn--ghost" id="constellationShuffle" type="button">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>Shuffle
+            </button>
+            <button class="btn btn--soft" id="constellationReset" type="button">
+              <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>Reset
+            </button>
+          </div>
+        </div>
+
+        <div class="constellation">
+          <div class="constellation__canvasWrap card card--gradient">
+            <canvas id="constellationCanvas" width="1100" height="520" aria-label="Capability constellation visualization"></canvas>
+            <div class="constellation__legend" id="constellationLegend"></div>
+          </div>
+
+          <aside class="constellation__panel card">
+            <h3 class="card__title"><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i>Focus</h3>
+            <p class="card__text" id="constellationHint">Hover a node to see details. Click to filter projects by that skill.</p>
+
+            <div class="focus" id="focusBox">
+              <div class="focus__title" id="focusTitle">Phila Hanong</div>
+              <div class="focus__meta" id="focusMeta">Software • Data • Business Solutions</div>
+              <div class="focus__tags" id="focusTags"></div>
+            </div>
+
+            <div class="profile-card__divider"></div>
+
+            <button class="btn" id="focusJump" type="button">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>View related projects
+            </button>
+
+            <p class="form__note" style="margin-top:10px">Works on desktop + mobile. Respects reduced-motion settings.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <h2 class="section__title">Projects</h2>
+            <p class="section__subtitle">Each project card links to GitHub.</p>
+          </div>
+          <div class="filters filters--compact" id="projectFilters" aria-label="Project filters"></div>
+        </div>
+
+        <div class="grid grid--3" id="projectGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Achievements & Programs</h2>
+          <p class="section__subtitle">Growth, recognition, and development.</p>
+        </div>
+
+        <div class="grid grid--2" id="achievementGrid"></div>
+
+        <div class="section__foot">
+          <div class="card card--soft">
+            <h3 class="card__title"><i class="fa-solid fa-certificate" aria-hidden="true"></i>Certifications</h3>
+            <div class="certs" id="certGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Contact</h2>
+          <p class="section__subtitle">Let’s connect — I respond quickly.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <h3 class="card__title"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Send a message</h3>
+            <form id="contactForm" class="form">
+              <label class="field"><span>Name</span><input name="name" type="text" required placeholder="Your name" /></label>
+              <label class="field"><span>Email</span><input name="email" type="email" required placeholder="you@example.com" /></label>
+              <label class="field"><span>Message</span><textarea name="message" rows="5" required placeholder="What would you like to build / analyze?"></textarea></label>
+              <button class="btn" type="submit"><i class="fa-solid fa-envelope-circle-check" aria-hidden="true"></i>Create email draft</button>
+              <p class="form__note">This form generates a ready-to-send email in your mail app (no backend needed).</p>
+            </form>
+          </div>
+
+          <div class="card card--gradient">
+            <h3 class="card__title"><i class="fa-solid fa-link" aria-hidden="true"></i>Quick links</h3>
+            <div class="quick-links" id="quickLinks"></div>
+
+            <div class="profile-card__divider"></div>
+
+            <div class="callout">
+              <div class="callout__icon" aria-hidden="true"><i class="fa-solid fa-shield-heart"></i></div>
+              <div>
+                <div class="callout__title">Clean & professional</div>
+                <div class="callout__text">Modern palette, interactive UI, and crisp readability — perfect for recruiters.</div>
+              </div>
+            </div>
+
+            <div class="tiny" style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px">
+              <span class="tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Dark & light mode</span>
+              <span class="tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Search & filters</span>
+              <span class="tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Vercel-ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">
+            <span class="brand__mark" aria-hidden="true">PH</span>
+            <div>
+              <div class="footer__name">Phila Hanong</div>
+              <div class="footer__small">Software • Data • Business Solutions</div>
+            </div>
+          </div>
+          <div class="footer__small">© <span id="year"></span> • Built with HTML, CSS & JS</div>
+        </div>
+
+        <div class="footer__right">
+          <a class="footer__link" href="#main">Back to top</a>
+          <span class="footer__dot" aria-hidden="true">•</span>
+          <a class="footer__link" id="footerGithub" href="#" target="_blank" rel="noreferrer">GitHub</a>
+          <span class="footer__dot" aria-hidden="true">•</span>
+          <a class="footer__link" id="footerLinkedin" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <dialog class="modal" id="projectModal" aria-label="Project details">
+    <div class="modal__inner">
+      <button class="icon-btn modal__close" id="modalClose" type="button" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal__content">
+        <div class="modal__header">
+          <h3 class="modal__title" id="modalTitle">Project</h3>
+          <div class="modal__meta" id="modalMeta"></div>
+        </div>
+
+        <div class="modal__hero">
+          <img id="modalImg" alt="" />
+        </div>
+
+        <p class="modal__desc" id="modalDesc"></p>
+        <div class="modal__tags" id="modalTags"></div>
+
+        <div class="modal__actions">
+          <a class="btn" id="modalGithub" href="#" target="_blank" rel="noreferrer">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>View on GitHub
+          </a>
+          <button class="btn btn--ghost" id="modalCopy" type="button">
+            <i class="fa-regular fa-copy" aria-hidden="true"></i>Copy link
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
